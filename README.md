@@ -7,7 +7,7 @@ Website: https://offsight-livid.vercel.app
 | Platform | Download |
 |---|---|
 | macOS 11+ (Intel, or Apple Silicon with Rosetta 2) | [Offsight-mac.dmg](https://github.com/kriangsak/offsight-releases/releases/latest/download/Offsight-mac.dmg) |
-| Windows 10 / 11, 64-bit | [Offsight-Setup.exe](https://github.com/kriangsak/offsight-releases/releases/latest/download/Offsight-Setup.exe) |
+| Windows 10 / 11, 64-bit | coming soon |
 
 The apps are not code-signed yet. On macOS, open System Settings → Privacy & Security → **Open Anyway**;
 on Windows, click **More info** → **Run anyway** in SmartScreen.
